@@ -170,5 +170,4 @@ Code Link: https://github.com/jad1staa/CART253/tree/main/prototyping%20arrays/pr
 ![alt text](paradise.png)
 
 [View online](https://jad1staa.github.io/PARADISE/final-build/)
-
 [View code](https://github.com/jad1staa/PARADISE)
