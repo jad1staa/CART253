@@ -1,4 +1,7 @@
 # Reflective Journal
+### Jad Nami
+This is the complete Reflective Journal for this CART253 Semester. 
+The journal entries for the final project are found at the bottom of the page.
 
 ## September 13, 2026
 
@@ -99,3 +102,32 @@ I would be interested in developing these ideas further, particularly by adding 
 ![alt text](bubbleverse.png)
 ![alt text](<word salad.png>)
 ![alt text](<solar system.png>)
+
+# Final Project: Reflective Journal
+
+## Final Project Week 1 — Conceptualization 
+
+text
+
+screenshot
+
+## Final Project Week 2 — Early Development
+
+text
+
+screenshot
+
+## Final Project Week 3 — Late Development & Working Demo 
+
+text
+
+screenshot
+
+## Final Project Week 4 — Polishing & Final Build 
+
+text
+
+screenshot
+
+
+
