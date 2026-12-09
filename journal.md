@@ -1,6 +1,7 @@
 # Reflective Journal
 ### Jad Nami
-This is the complete Reflective Journal for this CART253 Semester. 
+This is the complete Reflective Journal for this CART253 semester. 
+
 The journal entries for the final project are found at the bottom of the page.
 
 ## September 13, 2026
