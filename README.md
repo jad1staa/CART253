@@ -2,7 +2,7 @@
 
 This website documents my work for CART 253: Creative Computation 1. It collects my prototypes and experiments as I learn JavaScript, p5.js, and creative coding throughout the semester.
 
-![Banner image](./images/banner.jpg)
+![Banner image](banner.jpg)
 
 ## Useful Links
 
