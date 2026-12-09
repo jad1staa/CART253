@@ -161,3 +161,14 @@ Code Link: https://github.com/jad1staa/CART253/tree/main/prototyping%20arrays/pr
 Live Link: https://jad1staa.github.io/CART253/prototyping%20arrays/prototype%203%20arrays/
 
 Code Link: https://github.com/jad1staa/CART253/tree/main/prototyping%20arrays/prototype%203%20arrays
+
+
+## Final Project
+[Reflective Journal](./journal)
+
+### PARADISE
+![alt text](paradise.png)
+
+[View online](https://jad1staa.github.io/PARADISE/final-build/)
+
+[View code](https://github.com/jad1staa/PARADISE)
