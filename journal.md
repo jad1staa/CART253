@@ -149,6 +149,7 @@ This stage helped me understand how several of the programming concepts from cla
 By the end of this stage, PARADISE was beginning to feel like an actual interactive project instead of just an idea. The garden had a visual foundation, and the main interaction was taking shape. I now had something I could experiment with and improve, which gave me a much clearer direction for the next stage of development.
 
 ![alt text](paradise-early.png)
+VERY early screenshot.
 
 ## Final Project Week 3 — Late Development & Working Demo 
 
@@ -174,6 +175,7 @@ By the end of this stage, the central experience was working. I had moved from a
 
 ![alt text](paradise-late.png)
 ![alt text](paradise-demo.png)
+Screenshots of the working demo.
 
 
 ## Final Project Week 4 — Polishing & Final Build 
@@ -200,5 +202,9 @@ I'm particularly happy with the flower-generation system and the freedom it give
 
 
 ![alt text](paradise-final-night.png)
+Screenshot of the final build at night with the rain weather effect. 
+
 ![alt text](paradise-final-day.png)
+Screenshot of the final build at day with the strong sunlight weather effect. 
+
 
