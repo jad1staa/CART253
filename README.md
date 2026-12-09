@@ -170,5 +170,7 @@ Code Link: https://github.com/jad1staa/CART253/tree/main/prototyping%20arrays/pr
 ![alt text](paradise.png)
 
 https://jad1staa.github.io/PARADISE/
+
 [View Game Online](https://jad1staa.github.io/PARADISE/final-build/)
+
 [View Code](https://github.com/jad1staa/PARADISE)
